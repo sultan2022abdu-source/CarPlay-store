@@ -52,6 +52,17 @@
       "file": "com.apkupdater.apk",
       "icon": "icons\/com.apkupdater.png",
       "url": "https:\/\/raw.githubusercontent.com\/sultan2022abdu-source\/CarPlay-store\/main\/apps\/com.apkupdater.apk"
+    },
+    {
+      "name": "DouYin",
+      "version": "9.9.14",
+      "versionCode": 991014,
+      "size": 17171365,
+      "package": "com.ss.android.ugc.aweme",
+      "category": "سوشال",
+      "file": "com.ss.android.ugc.aweme.apk",
+      "icon": "icons\/com.ss.android.ugc.aweme.png",
+      "url": "https:\/\/raw.githubusercontent.com\/sultan2022abdu-source\/CarPlay-store\/main\/apps\/com.ss.android.ugc.aweme.apk"
     }
   ]
 }
