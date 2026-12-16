@@ -2,13 +2,13 @@
   "name": "متجر مركز كاربلاي",
   "apps": [
     {
-      "name": "DiAuto_0.3.12_G3",
+      "name": "DiAuto",
       "version": "0.3.12",
       "versionCode": 112,
       "size": 11482908,
       "package": "com.andrerinas.headunitrevived",
-      "file": "DiAuto_0.3.12_G3.apk",
-      "url": "https://raw.githubusercontent.com/sultan2022abdu-source/CarPlay-store/main/apps/DiAuto_0.3.12_G3.apk"
+      "file": "DiAuto.apk",
+      "url": "https://raw.githubusercontent.com/sultan2022abdu-source/CarPlay-store/main/apps/DiAuto.apk"
     },
     {
       "name": "livedrama",
@@ -20,13 +20,13 @@
       "url": "https://raw.githubusercontent.com/sultan2022abdu-source/CarPlay-store/main/apps/livedrama.apk"
     },
     {
-      "name": "vanced manager new",
+      "name": "vancedmanagernew",
       "version": "3.6.25",
       "versionCode": 385,
       "size": 2477424,
       "package": "com.revanced.net.revancedmanager",
-      "file": "vanced manager new.apk",
-      "url": "https://raw.githubusercontent.com/sultan2022abdu-source/CarPlay-store/main/apps/vanced manager new.apk"
+      "file": "vancedmanagernew.apk",
+      "url": "https://raw.githubusercontent.com/sultan2022abdu-source/CarPlay-store/main/apps/vancedmanagernew.apk"
     }
   ]
 }
