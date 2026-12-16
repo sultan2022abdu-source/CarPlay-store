@@ -77,6 +77,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.ivianuu.oneplusgestures.apk",
       "host": "release",
       "icon": "icons\/com.ivianuu.oneplusgestures.png"
+    },
+    {
+      "name": "YouTube",
+      "version": "21.39.525",
+      "versionCode": 1561299928,
+      "size": 136732812,
+      "package": "anddea.youtube",
+      "category": "سوشال",
+      "file": "anddea.youtube.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/anddea.youtube.apk",
+      "host": "release",
+      "icon": "icons\/anddea.youtube.png"
     }
   ]
 }
