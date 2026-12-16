@@ -101,6 +101,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/mark.via.gp.apk",
       "host": "release",
       "icon": "icons\/mark.via.gp.png"
+    },
+    {
+      "name": "YouTube Lite",
+      "version": "1.1",
+      "versionCode": 2,
+      "size": 1124342,
+      "package": "com.hexputilities.youtubelite",
+      "category": "سوشال",
+      "file": "com.hexputilities.youtubelite.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.hexputilities.youtubelite.apk",
+      "host": "release",
+      "icon": "icons\/com.hexputilities.youtubelite.png"
     }
   ]
 }
