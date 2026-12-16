@@ -27,15 +27,6 @@
       "package": "com.revanced.net.revancedmanager",
       "file": "vanced manager new.apk",
       "url": "https://raw.githubusercontent.com/sultan2022abdu-source/CarPlay-store/main/apps/vanced manager new.apk"
-    },
-    {
-      "name": "youtube",
-      "version": "21.39.525",
-      "versionCode": 1561299928,
-      "size": 136732812,
-      "package": "anddea.youtube",
-      "file": "youtube.apk",
-      "url": "https://raw.githubusercontent.com/sultan2022abdu-source/CarPlay-store/main/apps/youtube.apk"
     }
   ]
 }
