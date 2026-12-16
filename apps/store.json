@@ -41,6 +41,17 @@
       "file": "com.contacts.phonecall.phonedialer.caller.apk",
       "icon": "icons\/com.contacts.phonecall.phonedialer.caller.png",
       "url": "https:\/\/raw.githubusercontent.com\/sultan2022abdu-source\/CarPlay-store\/main\/apps\/com.contacts.phonecall.phonedialer.caller.apk"
+    },
+    {
+      "name": "APKUpdater",
+      "version": "3.0.3",
+      "versionCode": 52,
+      "size": 2876090,
+      "package": "com.apkupdater",
+      "category": "أخرى",
+      "file": "com.apkupdater.apk",
+      "icon": "icons\/com.apkupdater.png",
+      "url": "https:\/\/raw.githubusercontent.com\/sultan2022abdu-source\/CarPlay-store\/main\/apps\/com.apkupdater.apk"
     }
   ]
 }
