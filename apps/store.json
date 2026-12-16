@@ -89,6 +89,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/anddea.youtube.apk",
       "host": "release",
       "icon": "icons\/anddea.youtube.png"
+    },
+    {
+      "name": "Settings",
+      "version": "1.0",
+      "versionCode": 1,
+      "size": 11383857,
+      "package": "to.sok.settings",
+      "category": "أخرى",
+      "file": "to.sok.settings.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/to.sok.settings.apk",
+      "host": "release",
+      "icon": "icons\/to.sok.settings.png"
     }
   ]
 }
