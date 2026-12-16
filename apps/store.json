@@ -75,6 +75,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/app.revanced.android.gms.apk",
       "host": "release",
       "icon": "icons\/app.revanced.android.gms.png"
+    },
+    {
+      "name": "Via متصفح",
+      "version": "6.1.0",
+      "versionCode": 20241209,
+      "size": 1917064,
+      "package": "mark.via.gp",
+      "category": "أخرى",
+      "file": "mark.via.gp.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/mark.via.gp.apk",
+      "host": "release",
+      "icon": "icons\/mark.via.gp.png"
     }
   ]
 }
