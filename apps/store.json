@@ -87,6 +87,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/mark.via.gp.apk",
       "host": "release",
       "icon": "icons\/mark.via.gp.png"
+    },
+    {
+      "name": "Gestures",
+      "version": "3.4.3",
+      "versionCode": 118,
+      "size": 5454069,
+      "package": "com.ivianuu.oneplusgestures",
+      "category": "أخرى",
+      "file": "com.ivianuu.oneplusgestures.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.ivianuu.oneplusgestures.apk",
+      "host": "release",
+      "icon": "icons\/com.ivianuu.oneplusgestures.png"
     }
   ]
 }
