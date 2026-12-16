@@ -63,6 +63,18 @@
       "file": "com.ss.android.ugc.aweme.apk",
       "icon": "icons\/com.ss.android.ugc.aweme.png",
       "url": "https:\/\/raw.githubusercontent.com\/sultan2022abdu-source\/CarPlay-store\/main\/apps\/com.ss.android.ugc.aweme.apk"
+    },
+    {
+      "name": "MicroG RE",
+      "version": "7.4.1-dev.6",
+      "versionCode": 255070325,
+      "size": 46011478,
+      "package": "app.revanced.android.gms",
+      "category": "سوشال",
+      "file": "app.revanced.android.gms.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/app.revanced.android.gms.apk",
+      "host": "release",
+      "icon": "icons\/app.revanced.android.gms.png"
     }
   ]
 }
