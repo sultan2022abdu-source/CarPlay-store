@@ -7,6 +7,7 @@
       "versionCode": 112,
       "size": 11482908,
       "package": "com.andrerinas.headunitrevived",
+      "category": "ملاحة",
       "file": "DiAuto.apk",
       "url": "https://raw.githubusercontent.com/sultan2022abdu-source/CarPlay-store/main/apps/DiAuto.apk"
     },
@@ -16,6 +17,7 @@
       "versionCode": 185,
       "size": 12894477,
       "package": "com.sneig.livedrama",
+      "category": "سوشال",
       "file": "livedrama.apk",
       "url": "https://raw.githubusercontent.com/sultan2022abdu-source/CarPlay-store/main/apps/livedrama.apk"
     },
@@ -25,6 +27,7 @@
       "versionCode": 385,
       "size": 2477424,
       "package": "com.revanced.net.revancedmanager",
+      "category": "سوشال",
       "file": "vancedmanagernew.apk",
       "url": "https://raw.githubusercontent.com/sultan2022abdu-source/CarPlay-store/main/apps/vancedmanagernew.apk"
     }
