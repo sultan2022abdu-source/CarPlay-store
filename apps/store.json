@@ -44,9 +44,9 @@
     },
     {
       "name": "MicroG RE",
-      "version": "7.4.1-dev.6",
-      "versionCode": 255070325,
-      "size": 46011478,
+      "version": "7.6.2",
+      "versionCode": 255070343,
+      "size": 46270451,
       "package": "app.revanced.android.gms",
       "category": "سوشال",
       "file": "app.revanced.android.gms.apk",
