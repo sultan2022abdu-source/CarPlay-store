@@ -113,6 +113,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.hexputilities.youtubelite.apk",
       "host": "release",
       "icon": "icons\/com.hexputilities.youtubelite.png"
+    },
+    {
+      "name": "Brave",
+      "version": "1.78.97",
+      "versionCode": 427809722,
+      "size": 365659498,
+      "package": "com.brave.browser",
+      "category": "متصفح",
+      "file": "com.brave.browser.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.brave.browser.apk",
+      "host": "release",
+      "icon": "icons\/com.brave.browser.png"
     }
   ]
 }
