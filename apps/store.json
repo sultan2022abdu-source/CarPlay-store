@@ -125,6 +125,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.brave.browser.apk",
       "host": "release",
       "icon": "icons\/com.brave.browser.png"
+    },
+    {
+      "name": "YouTube Morphe",
+      "version": "21.16.256",
+      "versionCode": 1561068412,
+      "size": 129880182,
+      "package": "app.morphe.android.youtube",
+      "category": "سوشال",
+      "file": "app.morphe.android.youtube.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/app.morphe.android.youtube.apk",
+      "host": "release",
+      "icon": "icons\/app.morphe.android.youtube.png"
     }
   ]
 }
