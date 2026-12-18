@@ -137,6 +137,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/app.morphe.android.youtube.apk",
       "host": "release",
       "icon": "icons\/app.morphe.android.youtube.png"
+    },
+    {
+      "name": "CarTube",
+      "version": "1.0",
+      "versionCode": 1,
+      "size": 16883,
+      "package": "com.cartube.passenger",
+      "category": "سوشال",
+      "file": "com.cartube.passenger.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.cartube.passenger.apk",
+      "host": "release",
+      "icon": "icons\/com.cartube.passenger.png"
     }
   ]
 }
