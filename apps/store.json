@@ -1,166 +1,33 @@
 {
-  "name": "متجر مركز كاربلاي",
+  "name": "متجر كاربلاي",
+  "categories": [
+    "سوشال",
+    "ملاحة",
+    "صوت",
+    "بر",
+    "ألعاب",
+    "متصفح"
+  ],
   "apps": [
     {
-      "name": "DiAuto",
-      "version": "0.3.12",
-      "versionCode": 112,
-      "size": 11482908,
-      "package": "com.andrerinas.headunitrevived",
-      "category": "ملاحة",
-      "file": "DiAuto.apk",
-      "url": "https:\/\/raw.githubusercontent.com\/sultan2022abdu-source\/CarPlay-store\/main\/apps\/DiAuto.apk"
-    },
-    {
-      "name": "livedrama",
-      "version": "13.0.3",
-      "versionCode": 185,
-      "size": 12894477,
-      "package": "com.sneig.livedrama",
-      "category": "سوشال",
-      "file": "livedrama.apk",
-      "url": "https:\/\/raw.githubusercontent.com\/sultan2022abdu-source\/CarPlay-store\/main\/apps\/livedrama.apk"
-    },
-    {
-      "name": "vancedmanagernew",
-      "version": "3.6.25",
-      "versionCode": 385,
-      "size": 2477424,
-      "package": "com.revanced.net.revancedmanager",
-      "category": "سوشال",
-      "file": "vancedmanagernew.apk",
-      "url": "https:\/\/raw.githubusercontent.com\/sultan2022abdu-source\/CarPlay-store\/main\/apps\/vancedmanagernew.apk"
-    },
-    {
-      "name": "APKUpdater",
-      "version": "3.0.3",
-      "versionCode": 52,
-      "size": 2876090,
-      "package": "com.apkupdater",
+      "name": "AppStore-Android-v2.0.5",
+      "version": "2.0.5",
+      "versionCode": 20,
+      "size": 7908748,
+      "package": "com.alghurabi.appstore",
       "category": "أخرى",
-      "file": "com.apkupdater.apk",
-      "icon": "icons\/com.apkupdater.png",
-      "url": "https:\/\/raw.githubusercontent.com\/sultan2022abdu-source\/CarPlay-store\/main\/apps\/com.apkupdater.apk"
+      "file": "AppStore-Android-v2.0.5.apk",
+      "url": "https://raw.githubusercontent.com/sultan2022abdu-source/CarPlay-store/main/apps/AppStore-Android-v2.0.5.apk"
     },
     {
-      "name": "MicroG RE",
-      "version": "7.6.2",
-      "versionCode": 255070343,
-      "size": 46270451,
-      "package": "app.revanced.android.gms",
-      "category": "سوشال",
-      "file": "app.revanced.android.gms.apk",
-      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/app.revanced.android.gms.apk",
-      "host": "release",
-      "icon": "icons\/app.revanced.android.gms.png"
-    },
-    {
-      "name": "Gestures",
-      "version": "3.4.3",
-      "versionCode": 118,
-      "size": 5454069,
-      "package": "com.ivianuu.oneplusgestures",
-      "category": "أخرى",
-      "file": "com.ivianuu.oneplusgestures.apk",
-      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.ivianuu.oneplusgestures.apk",
-      "host": "release",
-      "icon": "icons\/com.ivianuu.oneplusgestures.png"
-    },
-    {
-      "name": "YouTube",
-      "version": "21.39.525",
-      "versionCode": 1561299928,
-      "size": 136732812,
-      "package": "anddea.youtube",
-      "category": "سوشال",
-      "file": "anddea.youtube.apk",
-      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/anddea.youtube.apk",
-      "host": "release",
-      "icon": "icons\/anddea.youtube.png"
-    },
-    {
-      "name": "Settings",
-      "version": "1.0",
-      "versionCode": 1,
-      "size": 11383857,
-      "package": "to.sok.settings",
-      "category": "أخرى",
-      "file": "to.sok.settings.apk",
-      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/to.sok.settings.apk",
-      "host": "release",
-      "icon": "icons\/to.sok.settings.png"
-    },
-    {
-      "name": "Via",
-      "version": "7.4.1",
-      "versionCode": 20261113,
-      "size": 4650724,
-      "package": "mark.via.gp",
-      "category": "متصفح",
-      "file": "mark.via.gp.apk",
-      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/mark.via.gp.apk",
-      "host": "release",
-      "icon": "icons\/mark.via.gp.png"
-    },
-    {
-      "name": "YouTube Lite",
-      "version": "1.1",
-      "versionCode": 2,
-      "size": 1124342,
-      "package": "com.hexputilities.youtubelite",
-      "category": "سوشال",
-      "file": "com.hexputilities.youtubelite.apk",
-      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.hexputilities.youtubelite.apk",
-      "host": "release",
-      "icon": "icons\/com.hexputilities.youtubelite.png"
-    },
-    {
-      "name": "Brave",
-      "version": "1.78.97",
-      "versionCode": 427809722,
-      "size": 365659498,
-      "package": "com.brave.browser",
-      "category": "متصفح",
-      "file": "com.brave.browser.apk",
-      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.brave.browser.apk",
-      "host": "release",
-      "icon": "icons\/com.brave.browser.png"
-    },
-    {
-      "name": "YouTube Morphe",
-      "version": "21.16.256",
-      "versionCode": 1561068412,
-      "size": 129880182,
-      "package": "app.morphe.android.youtube",
-      "category": "سوشال",
-      "file": "app.morphe.android.youtube.apk",
-      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/app.morphe.android.youtube.apk",
-      "host": "release",
-      "icon": "icons\/app.morphe.android.youtube.png"
-    },
-    {
-      "name": "CarTube",
-      "version": "1.0",
-      "versionCode": 1,
-      "size": 16883,
-      "package": "com.cartube.passenger",
-      "category": "سوشال",
-      "file": "com.cartube.passenger.apk",
-      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.cartube.passenger.apk",
-      "host": "release",
-      "icon": "icons\/com.cartube.passenger.png"
-    },
-    {
-      "name": "متجر كاربلاي",
-      "version": "2.0.3",
-      "versionCode": 18,
-      "size": 7958684,
+      "name": "CarPlayStore-Android-v2.0.5",
+      "version": "2.0.5",
+      "versionCode": 20,
+      "size": 7967340,
       "package": "com.alghurabi.carplaystore",
       "category": "أخرى",
-      "file": "com.alghurabi.carplaystore.apk",
-      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.alghurabi.carplaystore.apk",
-      "host": "release",
-      "icon": "icons\/com.alghurabi.carplaystore.png"
+      "file": "CarPlayStore-Android-v2.0.5.apk",
+      "url": "https://raw.githubusercontent.com/sultan2022abdu-source/CarPlay-store/main/apps/CarPlayStore-Android-v2.0.5.apk"
     }
   ]
 }
