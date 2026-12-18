@@ -149,6 +149,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.cartube.passenger.apk",
       "host": "release",
       "icon": "icons\/com.cartube.passenger.png"
+    },
+    {
+      "name": "متجر كاربلاي",
+      "version": "2.0.3",
+      "versionCode": 18,
+      "size": 7958684,
+      "package": "com.alghurabi.carplaystore",
+      "category": "أخرى",
+      "file": "com.alghurabi.carplaystore.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.alghurabi.carplaystore.apk",
+      "host": "release",
+      "icon": "icons\/com.alghurabi.carplaystore.png"
     }
   ]
 }
