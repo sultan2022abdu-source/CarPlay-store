@@ -32,6 +32,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/app.morphe.android.youtube.apk",
       "host": "release",
       "icon": "icons\/app.morphe.android.youtube.png"
+    },
+    {
+      "name": "MicroG RE",
+      "version": "7.6.2",
+      "versionCode": 255070343,
+      "size": 46270451,
+      "package": "app.revanced.android.gms",
+      "category": "سوشال",
+      "file": "app.revanced.android.gms.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/app.revanced.android.gms.apk",
+      "host": "release",
+      "icon": "icons\/app.revanced.android.gms.png"
     }
   ]
 }
