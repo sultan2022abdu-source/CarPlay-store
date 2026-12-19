@@ -1,13 +1,5 @@
 {
   "name": "متجر كاربلاي",
-  "categories": [
-    "سوشال",
-    "ملاحة",
-    "صوت",
-    "بر",
-    "ألعاب",
-    "متصفح"
-  ],
   "apps": [
     {
       "name": "AppStore-Android-v2.0.5",
@@ -17,7 +9,7 @@
       "package": "com.alghurabi.appstore",
       "category": "أخرى",
       "file": "AppStore-Android-v2.0.5.apk",
-      "url": "https://raw.githubusercontent.com/sultan2022abdu-source/CarPlay-store/main/apps/AppStore-Android-v2.0.5.apk"
+      "url": "https:\/\/raw.githubusercontent.com\/sultan2022abdu-source\/CarPlay-store\/main\/apps\/AppStore-Android-v2.0.5.apk"
     },
     {
       "name": "CarPlayStore-Android-v2.0.5",
@@ -27,7 +19,19 @@
       "package": "com.alghurabi.carplaystore",
       "category": "أخرى",
       "file": "CarPlayStore-Android-v2.0.5.apk",
-      "url": "https://raw.githubusercontent.com/sultan2022abdu-source/CarPlay-store/main/apps/CarPlayStore-Android-v2.0.5.apk"
+      "url": "https:\/\/raw.githubusercontent.com\/sultan2022abdu-source\/CarPlay-store\/main\/apps\/CarPlayStore-Android-v2.0.5.apk"
+    },
+    {
+      "name": "YouTube Morphe",
+      "version": "21.35.448",
+      "versionCode": 1561295329,
+      "size": 118662059,
+      "package": "app.morphe.android.youtube",
+      "category": "سوشال",
+      "file": "app.morphe.android.youtube.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/app.morphe.android.youtube.apk",
+      "host": "release",
+      "icon": "icons\/app.morphe.android.youtube.png"
     }
   ]
 }
