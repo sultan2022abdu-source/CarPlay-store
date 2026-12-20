@@ -34,6 +34,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/app.revanced.android.gms.apk",
       "host": "release",
       "icon": "icons\/app.revanced.android.gms.png"
+    },
+    {
+      "name": "Opera Mini",
+      "version": "9.0.1829.92366",
+      "versionCode": 91092366,
+      "size": 2945093,
+      "package": "com.opera.mini.native",
+      "category": "متصفح",
+      "file": "com.opera.mini.native.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.opera.mini.native.apk",
+      "host": "release",
+      "icon": "icons\/com.opera.mini.native.png"
     }
   ]
 }
