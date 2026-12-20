@@ -82,6 +82,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.alphainventor.filemanager.apk",
       "host": "release",
       "icon": "icons\/com.alphainventor.filemanager.png"
+    },
+    {
+      "name": "Waze",
+      "version": "4.107.1.0",
+      "versionCode": 1030489,
+      "size": 103211146,
+      "package": "com.waze",
+      "category": "ملاحة",
+      "file": "com.waze.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.waze.apk",
+      "host": "release",
+      "icon": "icons\/com.waze.png"
     }
   ]
 }
