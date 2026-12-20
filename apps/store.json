@@ -70,6 +70,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.hexputilities.youtubelite.apk",
       "host": "release",
       "icon": "icons\/com.hexputilities.youtubelite.png"
+    },
+    {
+      "name": "مدير الملفات +",
+      "version": "3.8.6",
+      "versionCode": 2403086,
+      "size": 22862278,
+      "package": "com.alphainventor.filemanager",
+      "category": "متصفح",
+      "file": "com.alphainventor.filemanager.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.alphainventor.filemanager.apk",
+      "host": "release",
+      "icon": "icons\/com.alphainventor.filemanager.png"
     }
   ]
 }
