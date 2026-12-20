@@ -2,16 +2,6 @@
   "name": "متجر كاربلاي",
   "apps": [
     {
-      "name": "AppStore-Android-v2.0.5",
-      "version": "2.0.5",
-      "versionCode": 20,
-      "size": 7908748,
-      "package": "com.alghurabi.appstore",
-      "category": "أخرى",
-      "file": "AppStore-Android-v2.0.5.apk",
-      "url": "https:\/\/raw.githubusercontent.com\/sultan2022abdu-source\/CarPlay-store\/main\/apps\/AppStore-Android-v2.0.5.apk"
-    },
-    {
       "name": "CarPlayStore-Android-v2.0.5",
       "version": "2.0.5",
       "versionCode": 20,
