@@ -46,6 +46,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.opera.mini.native.apk",
       "host": "release",
       "icon": "icons\/com.opera.mini.native.png"
+    },
+    {
+      "name": "دراما لايف",
+      "version": "13.0.3",
+      "versionCode": 185,
+      "size": 12894477,
+      "package": "com.sneig.livedrama",
+      "category": "سوشال",
+      "file": "com.sneig.livedrama.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.sneig.livedrama.apk",
+      "host": "release",
+      "icon": "icons\/com.sneig.livedrama.png"
     }
   ]
 }
