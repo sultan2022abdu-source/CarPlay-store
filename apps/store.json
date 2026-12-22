@@ -9,7 +9,7 @@
       "package": "com.alghurabi.carplaystore",
       "category": "أخرى",
       "file": "CarPlayStore-Android-v2.0.5.apk",
-      "url": "https://raw.githubusercontent.com/sultan2022abdu-source/CarPlay-store/main/apps/CarPlayStore-Android-v2.0.5.apk",
+      "url": "https:\/\/raw.githubusercontent.com\/sultan2022abdu-source\/CarPlay-store\/main\/apps\/CarPlayStore-Android-v2.0.5.apk",
       "host": "",
       "icon": ""
     },
@@ -21,9 +21,9 @@
       "package": "app.morphe.android.youtube",
       "category": "سوشال",
       "file": "app.morphe.android.youtube.apk",
-      "url": "https://github.com/sultan2022abdu-source/CarPlay-store/releases/download/apps/app.morphe.android.youtube.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/app.morphe.android.youtube.apk",
       "host": "release",
-      "icon": "icons/app.morphe.android.youtube.png"
+      "icon": "icons\/app.morphe.android.youtube.png"
     },
     {
       "name": "MicroG RE",
@@ -33,9 +33,9 @@
       "package": "app.revanced.android.gms",
       "category": "سوشال",
       "file": "app.revanced.android.gms.apk",
-      "url": "https://github.com/sultan2022abdu-source/CarPlay-store/releases/download/apps/app.revanced.android.gms.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/app.revanced.android.gms.apk",
       "host": "release",
-      "icon": "icons/app.revanced.android.gms.png"
+      "icon": "icons\/app.revanced.android.gms.png"
     },
     {
       "name": "Opera Mini",
@@ -45,9 +45,9 @@
       "package": "com.opera.mini.native",
       "category": "متصفح",
       "file": "com.opera.mini.native.apk",
-      "url": "https://github.com/sultan2022abdu-source/CarPlay-store/releases/download/apps/com.opera.mini.native.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.opera.mini.native.apk",
       "host": "release",
-      "icon": "icons/com.opera.mini.native.png"
+      "icon": "icons\/com.opera.mini.native.png"
     },
     {
       "name": "دراما لايف",
@@ -57,9 +57,9 @@
       "package": "com.sneig.livedrama",
       "category": "سوشال",
       "file": "com.sneig.livedrama.apk",
-      "url": "https://github.com/sultan2022abdu-source/CarPlay-store/releases/download/apps/com.sneig.livedrama.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.sneig.livedrama.apk",
       "host": "release",
-      "icon": "icons/com.sneig.livedrama.png"
+      "icon": "icons\/com.sneig.livedrama.png"
     },
     {
       "name": "YouTube Lite",
@@ -69,9 +69,9 @@
       "package": "com.hexputilities.youtubelite",
       "category": "سوشال",
       "file": "com.hexputilities.youtubelite.apk",
-      "url": "https://github.com/sultan2022abdu-source/CarPlay-store/releases/download/apps/com.hexputilities.youtubelite.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.hexputilities.youtubelite.apk",
       "host": "release",
-      "icon": "icons/com.hexputilities.youtubelite.png"
+      "icon": "icons\/com.hexputilities.youtubelite.png"
     },
     {
       "name": "مدير الملفات +",
@@ -81,9 +81,9 @@
       "package": "com.alphainventor.filemanager",
       "category": "متصفح",
       "file": "com.alphainventor.filemanager.apk",
-      "url": "https://github.com/sultan2022abdu-source/CarPlay-store/releases/download/apps/com.alphainventor.filemanager.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.alphainventor.filemanager.apk",
       "host": "release",
-      "icon": "icons/com.alphainventor.filemanager.png"
+      "icon": "icons\/com.alphainventor.filemanager.png"
     },
     {
       "name": "Waze",
@@ -93,9 +93,9 @@
       "package": "com.waze",
       "category": "ملاحة",
       "file": "com.waze.apk",
-      "url": "https://github.com/sultan2022abdu-source/CarPlay-store/releases/download/apps/com.waze.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.waze.apk",
       "host": "release",
-      "icon": "icons/com.waze.png"
+      "icon": "icons\/com.waze.png"
     },
     {
       "name": "ES",
@@ -105,9 +105,21 @@
       "package": "com.estrongs.android.pop",
       "category": "متصفح",
       "file": "com.estrongs.android.pop.apk",
-      "url": "https://github.com/sultan2022abdu-source/CarPlay-store/releases/download/apps/com.estrongs.android.pop.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.estrongs.android.pop.apk",
       "host": "release",
-      "icon": "icons/com.estrongs.android.pop.png"
+      "icon": "icons\/com.estrongs.android.pop.png"
+    },
+    {
+      "name": "Smarters Player Lite",
+      "version": "5.1",
+      "versionCode": 44,
+      "size": 30101529,
+      "package": "com.nst.smartersplayer",
+      "category": "سوشال",
+      "file": "com.nst.smartersplayer.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.nst.smartersplayer.apk",
+      "host": "release",
+      "icon": "icons\/com.nst.smartersplayer.png"
     }
   ]
 }
