@@ -3,15 +3,15 @@
   "apps": [
     {
       "name": "CarPlayStore-Android-v2.0.5",
-      "version": "2.0.5",
-      "versionCode": 20,
-      "size": 7967340,
+      "version": "2.1.0",
+      "versionCode": 21,
+      "size": 7969544,
       "package": "com.alghurabi.carplaystore",
       "category": "أخرى",
-      "file": "CarPlayStore-Android-v2.0.5.apk",
-      "url": "https:\/\/raw.githubusercontent.com\/sultan2022abdu-source\/CarPlay-store\/main\/apps\/CarPlayStore-Android-v2.0.5.apk",
-      "host": "",
-      "icon": ""
+      "file": "com.alghurabi.carplaystore.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.alghurabi.carplaystore.apk",
+      "host": "release",
+      "icon": "icons\/com.alghurabi.carplaystore.png"
     },
     {
       "name": "YouTube Morphe",
