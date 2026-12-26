@@ -120,6 +120,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.nst.smartersplayer.apk",
       "host": "release",
       "icon": "icons\/com.nst.smartersplayer.png"
+    },
+    {
+      "name": "TikTok",
+      "version": "48.4.2",
+      "versionCode": 2024804020,
+      "size": 498703134,
+      "package": "com.zhiliaoapp.musically",
+      "category": "سوشال",
+      "file": "com.zhiliaoapp.musically.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.zhiliaoapp.musically.apk",
+      "host": "release",
+      "icon": "icons\/com.zhiliaoapp.musically.png"
     }
   ]
 }
