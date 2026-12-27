@@ -168,6 +168,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.esaba.downloader.apk",
       "host": "release",
       "icon": "icons\/com.esaba.downloader.png"
+    },
+    {
+      "name": "APKUpdater",
+      "version": "0.0.604",
+      "versionCode": 604,
+      "size": 4130561,
+      "package": "com.apkupdater.ci",
+      "category": "أخرى",
+      "file": "com.apkupdater.ci.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.apkupdater.ci.apk",
+      "host": "release",
+      "icon": "icons\/com.apkupdater.ci.png"
     }
   ]
 }
