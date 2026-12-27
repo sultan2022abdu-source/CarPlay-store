@@ -180,6 +180,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.apkupdater.ci.apk",
       "host": "release",
       "icon": "icons\/com.apkupdater.ci.png"
+    },
+    {
+      "name": "Via",
+      "version": "7.7.0",
+      "versionCode": 20261222,
+      "size": 4268372,
+      "package": "mark.via.gp",
+      "category": "متصفح",
+      "file": "mark.via.gp.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/mark.via.gp.apk",
+      "host": "release",
+      "icon": "icons\/mark.via.gp.png"
     }
   ]
 }
