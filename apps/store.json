@@ -144,6 +144,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/app.rvx.android.youtube.apk",
       "host": "release",
       "icon": "icons\/app.rvx.android.youtube.png"
+    },
+    {
+      "name": "ضوء المحيطة",
+      "version": "1.10.3",
+      "versionCode": 74,
+      "size": 14607610,
+      "package": "com.lomo.ambientlight",
+      "category": "أخرى",
+      "file": "com.lomo.ambientlight.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.lomo.ambientlight.apk",
+      "host": "release",
+      "icon": "icons\/com.lomo.ambientlight.png"
     }
   ]
 }
