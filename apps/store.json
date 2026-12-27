@@ -132,6 +132,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.zhiliaoapp.musically.apk",
       "host": "release",
       "icon": "icons\/com.zhiliaoapp.musically.png"
+    },
+    {
+      "name": "RVX",
+      "version": "20.05.46",
+      "versionCode": 1552692672,
+      "size": 194059402,
+      "package": "app.rvx.android.youtube",
+      "category": "سوشال",
+      "file": "app.rvx.android.youtube.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/app.rvx.android.youtube.apk",
+      "host": "release",
+      "icon": "icons\/app.rvx.android.youtube.png"
     }
   ]
 }
