@@ -156,6 +156,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.lomo.ambientlight.apk",
       "host": "release",
       "icon": "icons\/com.lomo.ambientlight.png"
+    },
+    {
+      "name": "Downloader",
+      "version": "1.4.4",
+      "versionCode": 49,
+      "size": 2534108,
+      "package": "com.esaba.downloader",
+      "category": "أخرى",
+      "file": "com.esaba.downloader.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.esaba.downloader.apk",
+      "host": "release",
+      "icon": "icons\/com.esaba.downloader.png"
     }
   ]
 }
