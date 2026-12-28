@@ -213,6 +213,17 @@
       "url": "https://github.com/sultan2022abdu-source/CarPlay-store/releases/download/apps/dezz.stealth.apk",
       "host": "release",
       "icon": "icons/dezz.stealth.png"
+    },
+    {
+      "name": "App launcher",
+      "version": "5.11.2",
+      "versionCode": 51,
+      "size": 8189701,
+      "package": "com.simplemobiletools.applauncher",
+      "category": "أخرى",
+      "file": "com.simplemobiletools.applauncher.apk",
+      "url": "https://github.com/sultan2022abdu-source/CarPlay-store/releases/download/apps/com.simplemobiletools.applauncher.apk",
+      "host": "release"
     }
   ]
 }
