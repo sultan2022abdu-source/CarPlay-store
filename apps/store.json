@@ -212,6 +212,18 @@
       "file": "com.simplemobiletools.applauncher.apk",
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.simplemobiletools.applauncher.apk",
       "host": "release"
+    },
+    {
+      "name": "ReVanced Manager Plus",
+      "version": "3.6.25",
+      "versionCode": 385,
+      "size": 2477424,
+      "package": "com.revanced.net.revancedmanager",
+      "category": "أخرى",
+      "file": "com.revanced.net.revancedmanager.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.revanced.net.revancedmanager.apk",
+      "host": "release",
+      "icon": "icons\/com.revanced.net.revancedmanager.png"
     }
   ]
 }
