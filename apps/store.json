@@ -236,6 +236,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.abusultan.weather.apk",
       "host": "release",
       "icon": "icons\/com.abusultan.weather.png"
+    },
+    {
+      "name": "YouTube ReVanced",
+      "version": "21.40.166",
+      "versionCode": 1561301458,
+      "size": 123016944,
+      "package": "app.revanced.android.youtube",
+      "category": "سوشال",
+      "file": "app.revanced.android.youtube.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/app.revanced.android.youtube.apk",
+      "host": "release",
+      "icon": "icons\/app.revanced.android.youtube.png"
     }
   ]
 }
