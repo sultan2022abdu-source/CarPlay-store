@@ -248,6 +248,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/app.revanced.android.youtube.apk",
       "host": "release",
       "icon": "icons\/app.revanced.android.youtube.png"
+    },
+    {
+      "name": "Morphe MicroG",
+      "version": "8.0.2-dev.11",
+      "versionCode": 255070365,
+      "size": 47477489,
+      "package": "app.morphe.android.gms",
+      "category": "سوشال",
+      "file": "app.morphe.android.gms.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/app.morphe.android.gms.apk",
+      "host": "release",
+      "icon": "icons\/app.morphe.android.gms.png"
     }
   ]
 }
