@@ -224,6 +224,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.revanced.net.revancedmanager.apk",
       "host": "release",
       "icon": "icons\/com.revanced.net.revancedmanager.png"
+    },
+    {
+      "name": "الطقس",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "size": 83603,
+      "package": "com.abusultan.weather",
+      "category": "بر",
+      "file": "com.abusultan.weather.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.abusultan.weather.apk",
+      "host": "release",
+      "icon": "icons\/com.abusultan.weather.png"
     }
   ]
 }
