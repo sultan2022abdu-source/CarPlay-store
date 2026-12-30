@@ -260,6 +260,18 @@
       "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/app.morphe.android.gms.apk",
       "host": "release",
       "icon": "icons\/app.morphe.android.gms.png"
+    },
+    {
+      "name": "دليل البر",
+      "version": "1.5",
+      "versionCode": 6,
+      "size": 457368245,
+      "package": "com.abusultan.desertmaps",
+      "category": "بر",
+      "file": "com.abusultan.desertmaps.apk",
+      "url": "https:\/\/github.com\/sultan2022abdu-source\/CarPlay-store\/releases\/download\/apps\/com.abusultan.desertmaps.apk",
+      "host": "release",
+      "icon": "icons\/com.abusultan.desertmaps.png"
     }
   ]
 }
