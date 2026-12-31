@@ -271,7 +271,8 @@
       "file": "com.abusultan.desertmaps.apk",
       "url": "https://github.com/sultan2022abdu-source/CarPlay-store/releases/download/apps/com.abusultan.desertmaps.apk",
       "host": "release",
-      "icon": "icons/com.abusultan.desertmaps.png"
+      "icon": "icons/com.abusultan.desertmaps.png",
+      "description": "قبل التحميل التاكد من وجود المساحه الكافيه حجم التطبيق 2 جيجا"
     }
   ]
 }
