@@ -1,0 +1,39 @@
+name: إخفاء تطبيق العدادات من المتجر
+
+on:
+  push:
+    branches: [main]
+    paths: [apps/store.json]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gauges-${{ github.ref }}
+
+jobs:
+  hide:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: نقل التطبيق إلى ملف التحديث المستقل
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git clone -q --depth 1 --branch "$GITHUB_REF_NAME" \
+            "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY" repo
+          cd repo
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          # إعادة المحاولة إذا رُفع تطبيق آخر في اللحظة نفسها
+          for i in 1 2 3 4 5; do
+            result=0
+            python3 gauges/hide_from_store.py || result=$?
+            git add -A apps/store.json gauges
+            git diff --cached --quiet && exit "$result"
+            git commit -q -m 'نقل تحديث العدادات خارج قائمة المتجر'
+            git push -q origin "HEAD:$GITHUB_REF_NAME" && exit "$result"
+            git fetch -q --depth 1 origin "$GITHUB_REF_NAME"
+            git reset -q --hard FETCH_HEAD
+          done
+          exit 1
