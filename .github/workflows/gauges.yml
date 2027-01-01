@@ -3,7 +3,8 @@ name: إخفاء تطبيق العدادات من المتجر
 on:
   push:
     branches: [main]
-    paths: [apps/store.json]
+    # ملف سير العمل مذكور هنا ليعمل فور دمجه أيضاً
+    paths: [apps/store.json, .github/workflows/gauges.yml]
 
 permissions:
   contents: write
